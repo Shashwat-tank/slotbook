@@ -1,0 +1,16 @@
+# Render blueprint: a free Docker web service. Postgres comes from Neon (free tier);
+# paste its connection string into DATABASE_URL when Render asks.
+services:
+  - type: web
+    name: slotbook
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: Jwt__Key
+        generateValue: true
+      - key: Seed__Demo
+        value: "true"

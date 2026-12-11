@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SlotBook.Api/SlotBook.Api.csproj" />
+    <Project Path="src/SlotBook.Core/SlotBook.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SlotBook.Api.Tests/SlotBook.Api.Tests.csproj" />
+    <Project Path="tests/SlotBook.Core.Tests/SlotBook.Core.Tests.csproj" />
+  </Folder>
+</Solution>

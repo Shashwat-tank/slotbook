@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlotBook · Book an appointment</title>
+  <meta name="description" content="SlotBook demo: appointment booking with live availability, waitlists and reminders. Built with ASP.NET Core and PostgreSQL.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231d5c4b'/><path d='M9 12h14M9 17h9M9 22h6' stroke='white' stroke-width='2.5' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/book"><span class="logo"></span><span id="biz">SlotBook</span></a>
+    <nav id="nav"></nav>
+    <div id="who"></div>
+  </header>
+
+  <main id="view" aria-live="polite"></main>
+
+  <footer class="foot">
+    <span>SlotBook is a portfolio demo by Shashwat Tank. ASP.NET Core 10 · EF Core · PostgreSQL.</span>
+    <span><a href="/docs">API docs</a> · <a href="https://github.com/Shashwat-tank/slotbook">Source</a></span>
+  </footer>
+
+  <dialog id="login">
+    <form method="dialog" id="loginForm">
+      <h2 id="loginTitle">Sign in to book</h2>
+      <p class="muted small" id="loginHint">Or use a demo account below.</p>
+      <label id="nameRow" hidden>Name <input name="name" autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required autocomplete="email"></label>
+      <label>Password <input name="password" type="password" required minlength="8" autocomplete="current-password"></label>
+      <p class="error" id="loginError"></p>
+      <div class="row">
+        <button class="btn primary" value="submit" id="loginSubmit">Sign in</button>
+        <button class="btn ghost" type="button" id="toggleRegister">Create an account</button>
+      </div>
+      <div class="demo">
+        <span class="muted small">Demo accounts:</span>
+        <button type="button" class="chip" data-demo="client@slotbook.dev">Client</button>
+        <button type="button" class="chip" data-demo="maya@slotbook.dev">Staff</button>
+        <button type="button" class="chip" data-demo="admin@slotbook.dev">Admin</button>
+      </div>
+      <button type="button" class="close" id="loginClose" aria-label="Close">×</button>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
