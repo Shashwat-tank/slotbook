@@ -6,7 +6,7 @@ Clients book services with staff, get confirmation and reminder emails, and join
 
 The demo is a fictional physio and massage clinic in Calgary, with a small web front end on top of the API.
 
-**Live demo:** _coming soon_ · **API docs:** `/docs` (Scalar, OpenAPI 3.1)
+**Live demo:** [slotbook-74wz.onrender.com](https://slotbook-74wz.onrender.com) (free hosting, so the first load can take ~30 s) · **API docs:** `/docs` (Scalar, OpenAPI 3.1)
 
 | Book | Admin dashboard |
 | --- | --- |
